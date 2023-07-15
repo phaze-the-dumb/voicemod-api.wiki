@@ -10,7 +10,7 @@
 
 `name`: String
 
-`parameters`: Array<[VMVoiceParam](VMVoiceParam-Class)>
+`parameters`: [VMVoiceParam](VMVoiceParam-Class)
 
 `isEnabled`: Bool
 
