@@ -1,1 +1,3 @@
-Welcome to the voicemod-api wiki!
+# VoiceMod API Documentation
+
+*oh boy this will be fun to write*
