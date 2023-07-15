@@ -23,18 +23,18 @@ vm.init().then(async () => {
 
 ## Values:
 
-`user`: [VMUser](vmuser.md)
+`user`: [VMUser](vmuser)
 
-`voices`: [VMVoiceGroup](vmvoicegroup.md)
+`voices`: [VMVoiceGroup](vmvoicegroup)
 
-`favouriteVoices`: [VMVoiceGroup](vmvoicegroup.md)
+`favouriteVoices`: [VMVoiceGroup](vmvoicegroup)
 
-`customVoices`: [VMVoiceGroup](vmvoicegroup.md)
+`customVoices`: [VMVoiceGroup](vmvoicegroup)
 
-`newVoices`: [VMVoiceGroup](vmvoicegroup.md)
+`newVoices`: [VMVoiceGroup](vmvoicegroup)
 
-`currentVoice`: [VMVoice](vmvoice.md)
+`currentVoice`: [VMVoice](vmvoice)
 
 `rotaryVoiceExpires`: Number
 
-`soundboards`: [VMSoundBoardGroup](vmsoundboardgroup.md)
+`soundboards`: [VMSoundBoardGroup](vmsoundboardgroup)
