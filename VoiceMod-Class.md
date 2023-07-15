@@ -1,4 +1,5 @@
-Usage:
+## Usage
+
 ```js
 const { VoiceMod } = require('voicemod');
 
@@ -9,7 +10,7 @@ vm.init().then(async () => {
 })
 ```
 
-## Methods:
+## Methods
 
 `init(): Promise` - Used to open the connection to the voicemod application and loads all required data from the app
 
@@ -19,7 +20,7 @@ vm.init().then(async () => {
 
 `setVoiceParam(parameter: String, value: Number): Void` - Used to change voice parameters
 
-## Values:
+## Values
 
 `user`: [VMUser](VMUser-Class)
 
