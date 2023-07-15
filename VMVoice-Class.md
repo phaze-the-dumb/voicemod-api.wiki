@@ -1,10 +1,10 @@
-## Methods:
+## Methods
 
 `load(): Void` - Sets the current voice in voicemod to this voice
 
 `getImage(): Promise<VMImage>` - Gets the image of the voice, returns a promise of a [VMImage](VMImage-Class)
 
-## Values:
+## Values
 
 `id`: String
 
