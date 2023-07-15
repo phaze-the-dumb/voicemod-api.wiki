@@ -1,5 +1,3 @@
-# VoiceMod Class
-
 Usage:
 ```js
 const { VoiceMod } = require('voicemod');
