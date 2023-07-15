@@ -1,5 +1,3 @@
-# VMUser Class
-
 ## Values:
 
 `id`: String
