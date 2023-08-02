@@ -1,3 +1,5 @@
+**Note: Getting the user token can be painful, but I have a solution... Introducing the [TunaAuth](TunaAuth-Class) API!!!!**
+
 ## Usage
 
 ```js
