@@ -2,6 +2,7 @@
 
 *oh boy this will be fun to write*
 
-There are two main classes:
+There are three main classes:
 - [VoiceMod](VoiceMod-Class)
 - [TunaAPI](TunaAPI-Class)
+- [TunaAuth](TunaAuth-Class)
