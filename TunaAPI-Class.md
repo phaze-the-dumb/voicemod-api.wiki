@@ -21,3 +21,7 @@ tuna.login('VOICEMOD TUNA TOKEN HERE');
 `tts`: [TunaTextToSpeech](TunaTextToSpeech-Class)
 
 `user`: [TunaUser](TunaUser-Class)
+
+## Events
+
+`login` - returned the the user is logged in
